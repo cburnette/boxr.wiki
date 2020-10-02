@@ -76,7 +76,7 @@
 | PUT Update folder metadata | ✅ |
 | DEL Delete folder metadata | ✅ |
 | GET Get template by name | ✅ |
-| GET Get a template by ID | ⚠️ |
+| GET Get a template by ID | ✅ |
 | GET List enterprise templates | ✅ |
 | POST Create metadata template | ✅ |
 | PUT Update metadata template | ✅ |
