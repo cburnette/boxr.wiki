@@ -53,7 +53,7 @@
 | POST Create web link | ✅ |
 | PUT Update web link | ✅ |
 | DEL Delete web link | ✅ |
-|**Trash** | ⚠️ |
+|**Trash** | ✅ |
 | GET List trashed items | ✅ |
 | GET Get trashed file | ✅ |
 | POST Restore file | ✅ |
