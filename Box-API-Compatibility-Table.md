@@ -61,9 +61,9 @@
 | GET Get trashed folder | ✅ |
 | POST Restore folder | ✅ |
 | DEL Permanently delete folder | ✅ |
-| GET Get trashed web link | ⚠️ |
-| POST Restore web link | ⚠️ |
-| DEL Permanently delete web link | ⚠️ |
+| GET Get trashed web link | ✅ |
+| POST Restore web link | ✅ |
+| DEL Permanently delete web link | ✅ |
 |**Metadata** | ⚠️ |
 | GET List file's metadata | ✅ |
 | GET Get specific file metadata | ✅ |
