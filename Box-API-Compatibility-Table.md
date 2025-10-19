@@ -24,7 +24,7 @@
 | Classifications on Files              |   ⛔️   |
 | Classifications on Folders            |   ⛔️   |
 | Collaborations                        |    ✅   |
-| Collections                           |   ⚠️   |
+| Collections                           |   ✅   |
 | Comments                              |    ✅   |
 | Device Pinners                        |   ⛔️   |
 | Domain Restrictions (Collaborations)  |   ⛔️   |
