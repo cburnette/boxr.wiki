@@ -33,7 +33,7 @@
 | Email Aliases                         |    ✅   |
 | Events                                |    ✅   |
 | External Users                        |   ⛔️   |
-| File Requests                         |   ⛔️   |
+| File Requests                         |   ✅   |
 | File Version Legal Holds              |   ⛔️   |
 | File Version Retentions               |   ⛔️   |
 | File Versions                         |    ✅   |
