@@ -35,7 +35,7 @@
 | External Users                        |   ⛔️   |
 | File Requests                         |   ✅   |
 | File Version Legal Holds              |   ⛔️   |
-| File Version Retentions               |   ⛔️   |
+| File Version Retentions (Deprecated)  |   ⛔️   |
 | File Versions                         |    ✅   |
 | Files                                 |    ✅   |
 | Folder Locks                          |   ⛔️   |
